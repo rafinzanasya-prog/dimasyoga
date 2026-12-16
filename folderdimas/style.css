@@ -1,0 +1,65 @@
+body {
+    background-color: rgb(140, 208, 251);
+    font-family: Tahoma;
+    margin: 0;
+    padding: 0;
+}
+.main-header {
+    width: 100%;
+    background-color:rgb(210, 229, 255);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.header-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+.brand h1 {
+    color: darkblue;
+    margin: 0;
+    font-size: 30px;
+}
+.main-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+.main-nav li {
+    margin: 0;
+}
+.main-nav a {
+    position: relative;
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: darkblue;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: all 0.5s ease;
+}
+.main-nav a:hover {
+    background-color: rgb(37, 54, 70);
+    color: rgb(183, 230, 252);
+    transform: translateY(-5px);  
+}
+.main-nav a.active {
+    background-color: green;
+    color: rgb(252, 250, 250);
+    box-shadow: 0 5px;
+}
+.form-container {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 10px 20px;
+    align-items: center;
+}
+.form-label {
+    font-weight: bold;
+}
